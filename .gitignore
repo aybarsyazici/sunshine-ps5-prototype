@@ -1,0 +1,33 @@
+# Build output
+build/
+out/
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+
+# Visual Studio / CMake
+.vs/
+.vscode/
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+*.sln.docstates
+*.suo
+*.user
+
+# Compiled artifacts
+*.exe
+*.dll
+*.sys
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.obj
+
+# OS noise
+.DS_Store
+Thumbs.db
